@@ -1,0 +1,34 @@
+# --- Core Transformers & PEFT ---
+transformers
+accelerate
+datasets
+sentence-transformers
+peft
+bitsandbytes
+einops
+
+# --- LangChain Framework & Integrations ---
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-chroma
+
+# --- Vector Database ---
+chromadb
+
+# --- Data Handling & APIs ---
+pandas
+kaggle
+requests
+googlemaps
+python-dotenv
+
+# --- Agent Tools ---
+ddgs
+
+# --- Frontend ---
+streamlit
+
+# Note: torch, torchvision, and torchaudio are excluded 
+# because they were installed separately with Conda.

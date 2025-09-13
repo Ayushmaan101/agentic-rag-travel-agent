@@ -1,0 +1,24 @@
+# Python virtual environments
+venv/
+venv-torch/
+travel_agent/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive information
+.env
+
+# Large model and database files (should not be in version control)
+my-gemma-travel-model/
+chroma_db/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Log files
+logs/
+*.log
